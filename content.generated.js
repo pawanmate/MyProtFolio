@@ -282,6 +282,32 @@ window.PORTFOLIO_DATA = {
         "assets/sketchup/sketchup-bedroom-2.png"
       ],
       "documents": []
+    },
+    {
+      "title": "Aerospace Professor's Office",
+      "tag": "SKETCHUP · INTERIOR",
+      "categories": [
+        "sketchup"
+      ],
+      "client": "Dr. Vishnu Chipade",
+      "location": "IISc Bengaluru, India",
+      "description": "3D interior design for Dr. Vishnu Chipade at IISc Bengaluru, India. Separates a curved-sofa waiting lounge and executive workstation with vertical wood slats, illuminated modular shelving, a layered contour wall, world-map display wall, and stepped ceiling lighting.",
+      "tools": "SketchUp · Client: Dr. Vishnu Chipade · IISc Bengaluru, India · Interior & Space Planning",
+      "type": "Interior Design & 3D Visualization",
+      "software": "SketchUp",
+      "skills": "Interior Design · Space Planning · 3D Modelling · Visualization",
+      "scale": "Client: Dr. Vishnu Chipade · IISc Bengaluru, India",
+      "image": "assets/sketchup/aerospace-office-perspective.jpg",
+      "gallery": [
+        "assets/sketchup/aerospace-office-perspective.jpg",
+        "assets/sketchup/aerospace-office-plan-layout.jpg",
+        "assets/sketchup/aerospace-office-contour-wall.jpg",
+        "assets/sketchup/aerospace-office-contour-elevation.jpg",
+        "assets/sketchup/aerospace-office-media-wall.jpg",
+        "assets/sketchup/aerospace-office-entrance-section.jpg",
+        "assets/sketchup/aerospace-office-ceiling-plan.jpg"
+      ],
+      "documents": []
     }
   ]
 };

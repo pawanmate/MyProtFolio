@@ -297,11 +297,11 @@ window.PORTFOLIO_DATA = {
       "software": "SketchUp",
       "skills": "Interior Design · Space Planning · 3D Modelling · Visualization",
       "scale": "Client: Dr. Vishnu Chipade · IISc Bengaluru, India",
-      "image": "assets/sketchup/aerospace-office-perspective.jpg",
+      "image": "assets/sketchup/aerospace-office-contour-wall.jpg",
       "gallery": [
+        "assets/sketchup/aerospace-office-contour-wall.jpg",
         "assets/sketchup/aerospace-office-perspective.jpg",
         "assets/sketchup/aerospace-office-plan-layout.jpg",
-        "assets/sketchup/aerospace-office-contour-wall.jpg",
         "assets/sketchup/aerospace-office-contour-elevation.jpg",
         "assets/sketchup/aerospace-office-media-wall.jpg",
         "assets/sketchup/aerospace-office-entrance-section.jpg",
